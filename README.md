@@ -1,12 +1,11 @@
-Distance Contolled Object Systen using Proximity Sensor
-
-Overview
+***Distance Controlled Object Detection System using Proximity Sensor***
+**Overview**
 
 This project is an Arduino-based object detection system using an ultrasonic sensor mounted on a servo motor. The system is designed to detect objects (e.g., birds sitting on windows) and can adjust the detection range easily with a two-click push-button interface.
 
 While the inspiration comes from preventing birds from perching on apartment windows, this setup can be generalized as an adjustable object detection system for multiple applications.
 
-Features
+**Features**
 
 Adjustable detection range using a push button:
 
@@ -18,11 +17,11 @@ No click → 1 meter
 
 Servo-mounted ultrasonic sensor for directional scanning
 
-Real-time object detection
+Real-time object detection with buzzer alert
 
 Compact and low-cost hardware setup using Arduino Nano
 
-Hardware Used
+**Hardware Used**
 
 Arduino Nano
 
@@ -32,9 +31,11 @@ Servo motor
 
 Push button
 
+Buzzer
+
 Jumper wires and breadboard
 
-Software Used
+**Software Used**
 
 Arduino IDE
 
@@ -48,9 +49,9 @@ The servo motor sweeps the sensor across a specified area.
 
 The push button allows you to select the detection threshold.
 
-When an object is detected within the threshold, the system can trigger an alert (e.g., LED, buzzer, or other output).
+When an object is detected within the threshold, the buzzer sounds as an alert.
 
-Applications
+**Applications**
 
 Bird deterrent system for high-rise windows
 
@@ -58,7 +59,7 @@ General object detection in robotics or home automation
 
 Adjustable proximity alert systems
 
-Future Improvements
+**Future Improvements**
 
 Add Wi-Fi or Bluetooth connectivity for remote alerts
 
